@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="gelmut_isp_233_lab10_rpm.zadanie1">
+    <Position X="8.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>zadanie1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="gelmut_isp_233_lab10_rpm.PetrolMove" BaseTypeListCollapsed="true">
+    <Position X="10" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>zadanie1.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="gelmut_isp_233_lab10_rpm.ElectricMove" BaseTypeListCollapsed="true">
+    <Position X="8.25" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>zadanie1.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="gelmut_isp_233_lab10_rpm.GasMove" BaseTypeListCollapsed="true">
+    <Position X="11.75" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>zadanie1.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.21" Collapsed="true" />
+  </Class>
+  <Class Name="gelmut_isp_233_lab10_rpm.Car">
+    <Position X="6.5" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABAAQAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAA=</HashCode>
+      <FileName>zadanie1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="gelmut_isp_233_lab10_rpm.zadanie2">
+    <Position X="13.5" Y="2.5" Width="1.5" />
+    <NestedTypes>
+      <Interface Name="gelmut_isp_233_lab10_rpm.zadanie2.IMovable" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>zadanie2.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Interface>
+      <Class Name="gelmut_isp_233_lab10_rpm.zadanie2.Peshcom" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>zadanie2.cs</NewMemberFileName>
+        </TypeIdentifier>
+        <Lollipop Position="0.2" />
+      </Class>
+      <Class Name="gelmut_isp_233_lab10_rpm.zadanie2.Polet" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>zadanie2.cs</NewMemberFileName>
+        </TypeIdentifier>
+        <Lollipop Position="0.2" />
+      </Class>
+      <Class Name="gelmut_isp_233_lab10_rpm.zadanie2.Polet_Hodba" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>zadanie2.cs</NewMemberFileName>
+        </TypeIdentifier>
+        <Lollipop Position="0.2" />
+      </Class>
+      <Class Name="gelmut_isp_233_lab10_rpm.zadanie2.Cheater" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>zadanie2.cs</NewMemberFileName>
+        </TypeIdentifier>
+        <Lollipop Position="0.2" />
+      </Class>
+      <Class Name="gelmut_isp_233_lab10_rpm.zadanie2.character" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>zadanie2.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>zadanie2.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="gelmut_isp_233_lab10_rpm.IMovable">
+    <Position X="10" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>zadanie1.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
